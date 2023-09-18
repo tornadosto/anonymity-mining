@@ -1,10 +1,10 @@
 const crypto = require('crypto')
 const Decimal = require('decimal.js')
-const { bigInt } = require('snarkjs')
+const { bigInt } = require('@tornado/snarkjs')
 const { toBN, soliditySha3 } = require('web3-utils')
 const Web3 = require('web3')
 const web3 = new Web3()
-const { babyJub, pedersenHash, mimcsponge, poseidon } = require('circomlib')
+const { babyJub, pedersenHash, mimcsponge, poseidon } = require('@tornado/circomlib')
 
 const RewardExtData = {
   RewardExtData: {

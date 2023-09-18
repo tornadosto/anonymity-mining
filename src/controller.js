@@ -11,9 +11,9 @@ const {
   RewardArgs,
 } = require('./utils')
 const Account = require('./account')
-const MerkleTree = require('fixed-merkle-tree')
-const websnarkUtils = require('websnark/src/utils')
-const buildGroth16 = require('websnark/src/groth16')
+const MerkleTree = require('@tornado/fixed-merkle-tree')
+const websnarkUtils = require('@tornado/websnark/src/utils')
+const buildGroth16 = require('@tornado/websnark/src/groth16')
 
 const web3 = new Web3()
 

@@ -3,4 +3,4 @@
 pragma solidity ^0.6.0;
 pragma experimental ABIEncoderV2;
 
-import "tornado-trees/contracts/mocks/TornadoTreesMock.sol";
+import "@tornado/trees/contracts/mocks/TornadoTreesMock.sol";
