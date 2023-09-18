@@ -6,7 +6,7 @@
 
 ## Dependencies
 
-1. node 12
+1. node 16
 2. yarn
 3. zkutil (`brew install rust && cargo install zkutil`)
 
