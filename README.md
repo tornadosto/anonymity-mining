@@ -2,7 +2,7 @@
 
 ## v2 changes
 
-`TornadoTrees.sol` is no longer part of this project. It migrated to [@tornado/trees](https://git.tornado.ws/tornado-packages/tornado-trees)
+`TornadoTrees.sol` is no longer part of this project. It migrated to [@tornado/trees](https://codeberg.org/torndao/tornado-trees)
 
 ## Dependencies
 

@@ -2,7 +2,7 @@
   "name": "@tornado/anonymity-mining",
   "version": "2.1.5",
   "main": "index.js",
-  "repository": "https://git.tornado.ws/tornado-packages/anonymity-mining.git",
+  "repository": "https://codeberg.org/torndao/anonymity-mining.git",
   "author": "Tornadocash team <hello@tornado.cash>",
   "license": "MIT",
   "files": [
@@ -48,7 +48,7 @@
   },
   "dependencies": {
     "@tornado/circomlib": "^0.0.21",
-    "@tornado/fixed-merkle-tree": "0.3.4",
+    "@tornado/fixed-merkle-tree": "0.6.1",
     "@tornado/snarkjs": "0.1.20",
     "@tornado/trees": "^0.0.11",
     "@tornado/websnark": "^0.0.4",

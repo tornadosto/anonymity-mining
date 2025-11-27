@@ -1087,8 +1087,8 @@
 
 "@tornado/circomlib@0.0.21", "@tornado/circomlib@^0.0.21":
   version "0.0.21"
-  resolved "https://git.tornado.ws/api/packages/tornado-packages/npm/%40tornado%2Fcircomlib/-/0.0.21/circomlib-0.0.21.tgz#fb7a502aa32bcb2b23205a05877d1cd030c41b19"
-  integrity sha512-CFaqfgoWZBdD9xZurVOEalWKEVn/NzsT63W/VLGFRbmAUTYJ1vING9LjC0ZXBvec8vzyYquIkvNRdx6axFdJ5g==
+  resolved "https://codeberg.org/api/packages/torndao/npm/%40tornado%2Fcircomlib/-/0.0.21/circomlib-0.0.21.tgz#1bfb4abb140cbf1b45d291b73f5e3424ae3952cb"
+  integrity sha512-vcoHkwD8sWgpa9VObO1wwNm1JlYQAJYFb0l9zpS45F0GPZlszn5L5uWthAJz187yTURKoymsXqHjdlK+YJsN0A==
   dependencies:
     "@tornado/snarkjs" "0.1.20"
     blake-hash "^1.1.0"
@@ -1096,26 +1096,18 @@
     typedarray-to-buffer "^3.1.5"
     web3 "^1.2.11"
 
-"@tornado/fixed-merkle-tree@0.3.4":
-  version "0.3.4"
-  resolved "https://git.tornado.ws/api/packages/tornado-packages/npm/%40tornado%2Ffixed-merkle-tree/-/0.3.4/fixed-merkle-tree-0.3.4.tgz#16e057ab77ec99949df182a3bed03bee867c9dad"
-  integrity sha512-HMD2SVMP3G7f7nHkBMC48q8VJNI2t/ZFImzKewNUr6lQ+qyXYP32Ft6ICAeaOjoBAeIU76kfg/ZowED4Iu8iZg==
-  dependencies:
-    "@tornado/circomlib" "^0.0.21"
-    "@tornado/snarkjs" "^0.1.20"
-
-"@tornado/fixed-merkle-tree@^0.5.0":
-  version "0.5.1"
-  resolved "https://git.tornado.ws/api/packages/tornado-packages/npm/%40tornado%2Ffixed-merkle-tree/-/0.5.1/fixed-merkle-tree-0.5.1.tgz#bda51bc964a8ed86ce9735f49d1efe1f32595140"
-  integrity sha512-aMbCrnHLnvGWSr54/oT4IUg7106+F/55APn2uMhEeg0rQk5PXXRgzzqvHgBqyjRpMibKzOT7m7G8SMMVMpXFFg==
+"@tornado/fixed-merkle-tree@0.6.1", "@tornado/fixed-merkle-tree@^0.6.1":
+  version "0.6.1"
+  resolved "https://codeberg.org/api/packages/torndao/npm/%40tornado%2Ffixed-merkle-tree/-/0.6.1/fixed-merkle-tree-0.6.1.tgz#8cefbe7952c81e6ad843d69b0d1e9391086db287"
+  integrity sha512-hOi2IjqdU+fFhpNiIW2rTDHVxhAISU7ugzHU/IFKCxKK29h1jvKqAWGtrjaGKbPvE9yriESNykjZXhnFDhUqJw==
   dependencies:
     "@tornado/circomlib" "0.0.21"
     "@tornado/snarkjs" "0.1.20"
 
 "@tornado/snarkjs@0.1.20", "@tornado/snarkjs@^0.1.20":
   version "0.1.20"
-  resolved "https://git.tornado.ws/api/packages/tornado-packages/npm/%40tornado%2Fsnarkjs/-/0.1.20/snarkjs-0.1.20.tgz#d7610cd3c8dc10598da7dc3e40e5d7470c3aa8c7"
-  integrity sha512-mn+ePoQjqOHyDyK8AMy8SXYqNSxJWVswWVmMYvuc75/9bBtJ7SNtwrTByxmfWjrf4S3BM3IrGfHqBHEXY6gR4Q==
+  resolved "https://codeberg.org/api/packages/torndao/npm/%40tornado%2Fsnarkjs/-/0.1.20/snarkjs-0.1.20.tgz#715aaf30248fffb9b7a1ee558e9d1b9a765a0e99"
+  integrity sha512-Df0QvExjephUuWYWyXeIEZI91KZv+bBtIk/1aCWNXtglYl7ZnoeU3/BPvfR2JKRLR/WdxcFTXZSdKaIR10JlQg==
   dependencies:
     big-integer "^1.6.43"
     chai "^4.2.0"
@@ -1126,13 +1118,13 @@
 
 "@tornado/trees@^0.0.11":
   version "0.0.11"
-  resolved "https://git.tornado.ws/api/packages/tornado-packages/npm/%40tornado%2Ftrees/-/0.0.11/trees-0.0.11.tgz#3791e5c9e5ab6b96aa7daf95f09d957f19e5f61d"
-  integrity sha512-O2wcU7qjedN9HH0U4HzJJQ8FSsVVGtfgHMdib1+UnJN3tTFPsRBALy1KKi8ZiHRYwJxQ3l2siFbDZPcR5vvGLA==
+  resolved "https://codeberg.org/api/packages/torndao/npm/%40tornado%2Ftrees/-/0.0.11/trees-0.0.11.tgz#35f2f9f0b13b2d591a1d29475b736cdce3632cdb"
+  integrity sha512-Gfhm7AGxVoysFb4oiKSQ9KPsQZ+WFGb5jQS90EfMS83V6T7YBm358HbetTnQttvTIOY2EomAIFLy+HOmG30LcA==
   dependencies:
     "@openzeppelin/contracts" "^3.4.0"
     "@openzeppelin/upgrades-core" "^1.5.1"
     "@tornado/circomlib" "^0.0.21"
-    "@tornado/fixed-merkle-tree" "^0.5.0"
+    "@tornado/fixed-merkle-tree" "^0.6.1"
     circom "0.5.42"
     circom_runtime "^0.1.12"
     dotenv "^8.2.0"
@@ -1144,8 +1136,8 @@
 
 "@tornado/websnark@^0.0.4":
   version "0.0.4"
-  resolved "https://git.tornado.ws/api/packages/tornado-packages/npm/%40tornado%2Fwebsnark/-/0.0.4/websnark-0.0.4.tgz#4c603259b71172225a70e3d454344fa172710970"
-  integrity sha512-dHbaS41ILPq5NyVBDW8AmUPoSKvamtkTeIhyuKKmoyOrZMAUhJ9y1B2zRcejUKfhCZkIjAgCt9bvdzdOGGswwQ==
+  resolved "https://codeberg.org/api/packages/torndao/npm/%40tornado%2Fwebsnark/-/0.0.4/websnark-0.0.4.tgz#c15196db16e8c5965bd7c9938692b4289fd4e284"
+  integrity sha512-TZ2xanChs6CWCze2VfwlPbTbExdEblHZN8qKAXKAF1F5wkKfh4AZAUN+BnkSIWhc1eXJV/YPU74tQfgmFt5v7g==
   dependencies:
     "@tornado/snarkjs" "^0.1.20"
     big-integer "1.6.42"
