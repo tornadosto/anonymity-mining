@@ -1085,29 +1085,26 @@
   dependencies:
     defer-to-connect "^2.0.1"
 
-"@tornado/circomlib@0.0.21", "@tornado/circomlib@^0.0.21":
+"@tornado/circomlib@git+https://github.com/tornadosto/circomlib.git#18f959b72230621a0a528af49c4d8acb43135f2a":
   version "0.0.21"
-  resolved "https://codeberg.org/api/packages/torndao/npm/%40tornado%2Fcircomlib/-/0.0.21/circomlib-0.0.21.tgz#1bfb4abb140cbf1b45d291b73f5e3424ae3952cb"
-  integrity sha512-vcoHkwD8sWgpa9VObO1wwNm1JlYQAJYFb0l9zpS45F0GPZlszn5L5uWthAJz187yTURKoymsXqHjdlK+YJsN0A==
+  resolved "git+https://github.com/tornadosto/circomlib.git#18f959b72230621a0a528af49c4d8acb43135f2a"
   dependencies:
-    "@tornado/snarkjs" "0.1.20"
+    "@tornado/snarkjs" "git+https://github.com/tornadosto/snarkjs.git#f56b75107f09d99aa99726b054f4b170f4b8abdd"
     blake-hash "^1.1.0"
     blake2b "^2.1.3"
     typedarray-to-buffer "^3.1.5"
     web3 "^1.2.11"
 
-"@tornado/fixed-merkle-tree@0.6.1", "@tornado/fixed-merkle-tree@^0.6.1":
+"@tornado/fixed-merkle-tree@git+https://github.com/tornadosto/fixed-merkle-tree.git#fc274ec368301859edbec9a6defdd7da86fadd7a":
   version "0.6.1"
-  resolved "https://codeberg.org/api/packages/torndao/npm/%40tornado%2Ffixed-merkle-tree/-/0.6.1/fixed-merkle-tree-0.6.1.tgz#8cefbe7952c81e6ad843d69b0d1e9391086db287"
-  integrity sha512-hOi2IjqdU+fFhpNiIW2rTDHVxhAISU7ugzHU/IFKCxKK29h1jvKqAWGtrjaGKbPvE9yriESNykjZXhnFDhUqJw==
+  resolved "git+https://github.com/tornadosto/fixed-merkle-tree.git#fc274ec368301859edbec9a6defdd7da86fadd7a"
   dependencies:
-    "@tornado/circomlib" "0.0.21"
-    "@tornado/snarkjs" "0.1.20"
+    "@tornado/circomlib" "git+https://github.com/tornadosto/circomlib.git#18f959b72230621a0a528af49c4d8acb43135f2a"
+    "@tornado/snarkjs" "git+https://github.com/tornadosto/snarkjs.git#f56b75107f09d99aa99726b054f4b170f4b8abdd"
 
-"@tornado/snarkjs@0.1.20", "@tornado/snarkjs@^0.1.20":
+"@tornado/snarkjs@git+https://github.com/tornadosto/snarkjs.git#f56b75107f09d99aa99726b054f4b170f4b8abdd":
   version "0.1.20"
-  resolved "https://codeberg.org/api/packages/torndao/npm/%40tornado%2Fsnarkjs/-/0.1.20/snarkjs-0.1.20.tgz#715aaf30248fffb9b7a1ee558e9d1b9a765a0e99"
-  integrity sha512-Df0QvExjephUuWYWyXeIEZI91KZv+bBtIk/1aCWNXtglYl7ZnoeU3/BPvfR2JKRLR/WdxcFTXZSdKaIR10JlQg==
+  resolved "git+https://github.com/tornadosto/snarkjs.git#f56b75107f09d99aa99726b054f4b170f4b8abdd"
   dependencies:
     big-integer "^1.6.43"
     chai "^4.2.0"
@@ -1116,15 +1113,14 @@
     keccak "^2.0.0"
     yargs "^12.0.5"
 
-"@tornado/trees@^0.0.11":
+"@tornado/trees@git+https://github.com/tornadosto/tornado-trees.git#027d48749eaaecaec40bd743a1536b7e429517af":
   version "0.0.11"
-  resolved "https://codeberg.org/api/packages/torndao/npm/%40tornado%2Ftrees/-/0.0.11/trees-0.0.11.tgz#35f2f9f0b13b2d591a1d29475b736cdce3632cdb"
-  integrity sha512-Gfhm7AGxVoysFb4oiKSQ9KPsQZ+WFGb5jQS90EfMS83V6T7YBm358HbetTnQttvTIOY2EomAIFLy+HOmG30LcA==
+  resolved "git+https://github.com/tornadosto/tornado-trees.git#027d48749eaaecaec40bd743a1536b7e429517af"
   dependencies:
     "@openzeppelin/contracts" "^3.4.0"
     "@openzeppelin/upgrades-core" "^1.5.1"
-    "@tornado/circomlib" "^0.0.21"
-    "@tornado/fixed-merkle-tree" "^0.6.1"
+    "@tornado/circomlib" "git+https://github.com/tornadosto/circomlib.git#18f959b72230621a0a528af49c4d8acb43135f2a"
+    "@tornado/fixed-merkle-tree" "git+https://github.com/tornadosto/fixed-merkle-tree.git#fc274ec368301859edbec9a6defdd7da86fadd7a"
     circom "0.5.42"
     circom_runtime "^0.1.12"
     dotenv "^8.2.0"
@@ -1134,12 +1130,11 @@
     snarkjs "^0.3.57"
     tmp-promise "^3.0.2"
 
-"@tornado/websnark@^0.0.4":
+"@tornado/websnark@git+https://github.com/tornadosto/websnark.git#279fbcb2be5ebcf49f3c156fe104570d33344463":
   version "0.0.4"
-  resolved "https://codeberg.org/api/packages/torndao/npm/%40tornado%2Fwebsnark/-/0.0.4/websnark-0.0.4.tgz#c15196db16e8c5965bd7c9938692b4289fd4e284"
-  integrity sha512-TZ2xanChs6CWCze2VfwlPbTbExdEblHZN8qKAXKAF1F5wkKfh4AZAUN+BnkSIWhc1eXJV/YPU74tQfgmFt5v7g==
+  resolved "git+https://github.com/tornadosto/websnark.git#279fbcb2be5ebcf49f3c156fe104570d33344463"
   dependencies:
-    "@tornado/snarkjs" "^0.1.20"
+    "@tornado/snarkjs" "git+https://github.com/tornadosto/snarkjs.git#f56b75107f09d99aa99726b054f4b170f4b8abdd"
     big-integer "1.6.42"
 
 "@truffle/abi-utils@^1.0.3":
@@ -2179,9 +2174,9 @@ blake2b-wasm@^2.4.0:
     b4a "^1.0.1"
     nanoassert "^2.0.0"
 
-"blake2b-wasm@git+https://github.com/jbaylina/blake2b-wasm.git":
+"blake2b-wasm@https://github.com/jbaylina/blake2b-wasm.git":
   version "2.1.0"
-  resolved "git+https://github.com/jbaylina/blake2b-wasm.git#0d5f024b212429c7f50a7f533aa3a2406b5b42b3"
+  resolved "https://github.com/jbaylina/blake2b-wasm.git#0d5f024b212429c7f50a7f533aa3a2406b5b42b3"
   dependencies:
     nanoassert "^1.0.0"
 

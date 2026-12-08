@@ -2,7 +2,7 @@
   "name": "@tornado/anonymity-mining",
   "version": "2.1.5",
   "main": "index.js",
-  "repository": "https://codeberg.org/torndao/anonymity-mining.git",
+  "repository": "https://github.com/tornadosto/anonymity-mining.git",
   "author": "Tornadocash team <hello@tornado.cash>",
   "license": "MIT",
   "files": [
@@ -47,11 +47,11 @@
     "truffle-plugin-verify": "^0.3.11"
   },
   "dependencies": {
-    "@tornado/circomlib": "^0.0.21",
-    "@tornado/fixed-merkle-tree": "0.6.1",
-    "@tornado/snarkjs": "0.1.20",
-    "@tornado/trees": "^0.0.11",
-    "@tornado/websnark": "^0.0.4",
+    "@tornado/circomlib": "git+https://github.com/tornadosto/circomlib.git#18f959b72230621a0a528af49c4d8acb43135f2a",
+    "@tornado/fixed-merkle-tree": "git+https://github.com/tornadosto/fixed-merkle-tree.git#fc274ec368301859edbec9a6defdd7da86fadd7a",
+    "@tornado/snarkjs": "git+https://github.com/tornadosto/snarkjs.git#f56b75107f09d99aa99726b054f4b170f4b8abdd",
+    "@tornado/trees": "git+https://github.com/tornadosto/tornado-trees.git#027d48749eaaecaec40bd743a1536b7e429517af",
+    "@tornado/websnark": "git+https://github.com/tornadosto/websnark.git#279fbcb2be5ebcf49f3c156fe104570d33344463",
     "decimal.js": "^10.2.0",
     "eth-sig-util": "^2.5.3",
     "web3": "^1.2.11"
